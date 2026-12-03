@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Triage Copilot for JSM</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.65; color: #172b4d; max-width: 760px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.7rem; line-height: 1.3; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #dfe1e6; padding-bottom: 0.3rem; }
+  .updated { color: #5e6c84; margin-top: 0; }
+  ul { padding-left: 1.4rem; }
+  li { margin: 0.3rem 0; }
+  a { color: #0052cc; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy for Triage Copilot for JSM</h1>
+<p class="updated">Last updated: December 3, 2026</p>
+
+<p>Triage Copilot for JSM ("the App") is an Atlassian Forge app developed by kawahara-dev ("we", "us"). This policy describes what data the App processes and how.</p>
+
+<h2>1. What the App does</h2>
+<p>The App assists first-pass triage of Jira Service Management requests: it reads request content to propose a category and priority, finds similar resolved requests and related Confluence pages, drafts a first response as an internal comment, and — only after a human approves in conversation — applies the priority, a category label and, when the project has a component matching the category, a queue component to the request.</p>
+
+<h2>2. Data the App accesses</h2>
+<p>Through the Atlassian APIs, and only within the Jira site where the App is installed, the App accesses:</p>
+<ul>
+  <li>Issue data of service requests: summary, description, status, priority, labels, components, and timestamps.</li>
+  <li>Confluence page titles and links returned by content search, used to suggest related runbooks.</li>
+</ul>
+<p>The App does not access data outside the installing site, and it does not make network calls to any server other than Atlassian's own APIs.</p>
+
+<h2>3. Data the App stores</h2>
+<p>The App stores the following in Forge Key-Value storage, which resides inside the installing customer's Atlassian site:</p>
+<ul>
+  <li>A list of newly created requests awaiting triage (issue key, summary, registration time), capped at 100 entries.</li>
+  <li>A triage activity log (issue key, category, timestamp), capped at 500 entries, used for the daily summary shown in the App's queue panel.</li>
+  <li>Daily summary aggregates (date, counts per category).</li>
+</ul>
+<p>No issue content is sent to, or stored on, any system operated by us. We operate no servers for the App; it runs entirely on the Atlassian Forge platform ("Runs on Atlassian").</p>
+
+<h2>4. How data is used</h2>
+<p>Stored and accessed data is used solely to provide the App's features to users of the installing site. We do not sell, rent, or share customer data with third parties, and we do not use it for advertising or profiling.</p>
+
+<h2>5. AI processing</h2>
+<p>Classification, prioritisation, similarity ranking and draft assembly are performed by deterministic code inside the App. Conversational interaction is provided by Atlassian Rovo, which processes prompts under the installing site's own Atlassian/Rovo terms and data policies. The App does not call any third-party AI service and does not use Forge LLMs.</p>
+
+<h2>6. Data retention and deletion</h2>
+<p>Data stored by the App remains within the customer's Atlassian site. Uninstalling the App removes the App's access; stored app data is handled according to Atlassian Forge's data retention behaviour for uninstalled apps. Customers may also ask us how to purge the App's stored keys at any time via the contact below.</p>
+
+<h2>7. Security</h2>
+<p>The App inherits the Atlassian Forge platform's security controls, including encryption in transit and at rest, scoped API permissions (the App requests only the scopes it needs: read/write Jira work, read Jira users, Confluence content read and search, and app storage), and tenant isolation between sites.</p>
+
+<h2>8. Changes to this policy</h2>
+<p>We may update this policy when the App's features change. The current version will always be available at this URL, with the "Last updated" date revised.</p>
+
+<h2>9. Contact</h2>
+<p>kawahara-dev — <a href="mailto:Kawahara.musiku@gmail.com">Kawahara.musiku@gmail.com</a></p>
+
+</body>
+</html>
